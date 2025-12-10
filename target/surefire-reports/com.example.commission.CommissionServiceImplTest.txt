@@ -1,0 +1,4 @@
+-------------------------------------------------------------------------------
+Test set: com.example.commission.CommissionServiceImplTest
+-------------------------------------------------------------------------------
+Tests run: 8, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.968 s -- in com.example.commission.CommissionServiceImplTest
